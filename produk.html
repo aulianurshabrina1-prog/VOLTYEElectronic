@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Produk & Stok - VOLT Elektronik</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="produk"><header class="topbar"><a class="brand" href="index.html">VOLT<span>Elektronik</span></a><nav aria-label="Menu utama"><a href="index.html" data-n="dashboard">Dashboard</a><a href="produk.html" data-n="produk">Produk &amp; Stok</a><a href="penjualan.html" data-n="penjualan">Kasir</a><a href="riwayat.html" data-n="riwayat">Riwayat</a></nav></header><main>
+<h1>Produk &amp; Stok</h1>
+<div class="grid2">
+  <section aria-labelledby="h-form" class="card">
+    <h2 id="h-form">Tambah produk</h2>
+    <form id="formProduk" novalidate>
+      <input type="hidden" id="pId">
+      <label for="pNama">Nama produk</label>
+      <input id="pNama" type="text" placeholder="Contoh: Headset Bluetooth">
+      <small class="err" id="eNama"></small>
+      <label for="pKategori">Kategori</label>
+      <select id="pKategori">
+        <option value="">-- Pilih kategori --</option>
+        <option>Smartphone</option><option>Laptop</option><option>Audio</option><option>Aksesoris</option>
+      </select>
+      <small class="err" id="eKategori"></small>
+      <label for="pHarga">Harga (Rp)</label>
+      <input id="pHarga" type="number" min="0" placeholder="150000">
+      <small class="err" id="eHarga"></small>
+      <label for="pStok">Stok awal</label>
+      <input id="pStok" type="number" min="0" placeholder="10">
+      <small class="err" id="eStok"></small>
+      <div class="row"><button class="btn" type="submit" id="btnSimpan">Simpan produk</button>
+      <button class="btn ghost" type="button" id="btnBatal" hidden>Batal edit</button></div>
+    </form>
+  </section>
+  <section aria-labelledby="h-tabel" class="card">
+    <h2 id="h-tabel">Daftar produk</h2>
+    <input id="cari" type="search" placeholder="Cari nama atau kategori..." aria-label="Cari produk">
+    <div class="scroll"><table>
+      <thead><tr><th>Produk</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Aksi</th></tr></thead>
+      <tbody id="tbProduk"></tbody>
+    </table></div>
+  </section>
+</div>
+</main><footer class="foot"><p>UAS Pemrograman Web 1 - AULIA NUR SHABRINA</p></footer><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kasir - VOLT Elektronik</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="penjualan"><header class="topbar"><a class="brand" href="index.html">VOLT<span>Elektronik</span></a><nav aria-label="Menu utama"><a href="index.html" data-n="dashboard">Dashboard</a><a href="produk.html" data-n="produk">Produk &amp; Stok</a><a href="penjualan.html" data-n="penjualan">Kasir</a><a href="riwayat.html" data-n="riwayat">Riwayat</a></nav></header><main>
+<h1>Kasir penjualan</h1>
+<div class="grid2">
+  <section aria-labelledby="h-pilih" class="card">
+    <h2 id="h-pilih">Pilih barang</h2>
+    <label for="sProduk">Produk</label>
+    <select id="sProduk"></select>
+    <label for="sQty">Jumlah</label>
+    <input id="sQty" type="number" min="1" value="1">
+    <small class="err" id="eItem"></small>
+    <button class="btn" type="button" id="btnTambah">Tambah ke keranjang</button>
+  </section>
+  <section aria-labelledby="h-keranjang" class="card">
+    <h2 id="h-keranjang">Keranjang</h2>
+    <ul class="list" id="keranjang"></ul>
+    <p class="total">Total: <strong id="total">Rp0</strong></p>
+    <label for="sPembeli">Nama pembeli</label>
+    <input id="sPembeli" type="text" placeholder="Nama pembeli">
+    <small class="err" id="ePembeli"></small>
+    <button class="btn" type="button" id="btnBayar">Selesaikan transaksi</button>
+  </section>
+</div>
+</main><footer class="foot"><p>UAS Pemrograman Web 1 - AULIA NUR SHABRINA</p></footer><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app.js"></script></body></html>

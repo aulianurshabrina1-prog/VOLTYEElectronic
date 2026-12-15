@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Riwayat - VOLT Elektronik</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body data-page="riwayat"><header class="topbar"><a class="brand" href="index.html">VOLT<span>Elektronik</span></a><nav aria-label="Menu utama"><a href="index.html" data-n="dashboard">Dashboard</a><a href="produk.html" data-n="produk">Produk &amp; Stok</a><a href="penjualan.html" data-n="penjualan">Kasir</a><a href="riwayat.html" data-n="riwayat">Riwayat</a></nav></header><main>
+<h1>Riwayat transaksi</h1>
+<section class="card" aria-labelledby="h-filter">
+  <h2 id="h-filter">Filter</h2>
+  <div class="row">
+    <input id="fCari" type="search" placeholder="Cari nama pembeli atau barang..." aria-label="Cari transaksi">
+    <input id="fTanggal" type="date" aria-label="Filter tanggal">
+    <button class="btn ghost" id="fReset" type="button">Reset</button>
+  </div>
+  <p class="total">Omzet tampil: <strong id="omzet">Rp0</strong> dari <span id="jumlah">0</span> transaksi</p>
+</section>
+<section aria-labelledby="h-trx">
+  <h2 id="h-trx">Daftar transaksi</h2>
+  <div id="riwayat"></div>
+</section>
+</main><footer class="foot"><p>UAS Pemrograman Web 1 - AULIA NUR SHABRINA</p></footer><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app.js"></script></body></html>
